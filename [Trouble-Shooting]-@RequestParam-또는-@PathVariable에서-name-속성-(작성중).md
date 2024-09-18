@@ -1,0 +1,1 @@
+출처 : https://www.inflearn.com/community/questions/1087879/pathvariable-name-%EC%83%9D%EB%9E%B5-%EC%A7%88%EB%AC%B8-%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4?srsltid=AfmBOoqJulvGyZn_vDHkq-6M1tIV1kpzMAeV-_c0KdmPWVTSs2AzAzIe
