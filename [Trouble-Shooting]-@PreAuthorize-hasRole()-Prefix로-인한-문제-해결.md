@@ -1,5 +1,6 @@
 # ⭐ 문제 상황  
-POSTMAN으로 테스트 중 Header에 임의로 Role 값을 설정하고, `@PreAuthorize("hasRole('')")` 기능을 이용해 권한 체크를 시도하였습니다. Header의 key와 value, 그리고 hasRole 내부의 Role name이 모두 올바르게 설정되었음에도 불구하고 계속해서 Access Denied 에러가 발생하였습니다.
+POSTMAN으로 테스트 중 Header에 임의로 Role 값을 설정하고, `@PreAuthorize("hasRole('')")` 기능을 이용해 권한 체크를 시도하였습니다.  
+Header의 key와 value, 그리고 hasRole 내부의 Role name이 모두 올바르게 설정되었음에도 불구하고 계속해서 Access Denied 에러가 발생하였습니다.
 
 ### 참고 이미지
 **1. POSTMAN으로 보낸 값**  
